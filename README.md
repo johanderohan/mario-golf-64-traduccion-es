@@ -9,7 +9,7 @@ Se distribuye como **parche XDELTA**; necesitas tu propia copia del juego.
 
 ## Estado
 
-Versión **[v1.0 — Menús, ayudas y marcador en castellano](https://github.com/johanderohan/mario-golf-64-traduccion-es/releases/tag/v1.0)**, disponible **en revisión**.
+Versión **[v1.1 — Ficha de la bola, tipos de golpe y nombres corregidos](https://github.com/johanderohan/mario-golf-64-traduccion-es/releases/tag/v1.1)**, disponible **en revisión**.
 
 - Banco de **500 entradas** de mensajes, menús, reglas, nombres y torneos: 476 modificadas y 24 conservadas (nombres, tecnicismos, «No», símbolos o datos técnicos).
 - Créditos: 138 entradas revisadas, **31 cargos y rótulos traducidos**, con personas y empresas conservadas.
@@ -18,6 +18,8 @@ Versión **[v1.0 — Menús, ayudas y marcador en castellano](https://github.com
 - Tildes, eñes y signos de apertura añadidos a las fuentes del juego. Se mantienen las unidades y reglas originales.
 
 ### Comprobaciones y límites
+
+En la v1.1 se han visto en emulador, desde arranque en frío, la tarjeta de personaje con «Recto», el rótulo «Hoyo N» al presentar cada hoyo y la ficha de la bola tras un golpe («CALLE», «FALTAN»). Las cabeceras de la pantalla de clasificación y el nombre «Bebé Mario» en ella solo están comprobados en los archivos, no en pantalla.
 
 Se han recorrido desde partida nueva el menú principal, las siete selecciones de modo de un jugador, Opciones, Récords, ayudas, selección de Minigolf e inicio de Torneo. Se han revisado los controles dibujados, párrafos de ayuda largos, el contador del siguiente campo y letras acentuadas. El guardado y la carga se comprobaron en un proceso nuevo con memoria aislada: al reanudar el hoyo vuelve a su inicio, igual que el original.
 
@@ -29,7 +31,7 @@ Se conservan voces y logotipo, nombres propios y tecnicismos habituales del golf
 
 ## Cómo aplicar el parche
 
-1. Descarga **Mario.Golf.N64.ES.v1.0.xdelta** de [Releases](https://github.com/johanderohan/mario-golf-64-traduccion-es/releases/tag/v1.0).
+1. Descarga **Mario.Golf.N64.ES.v1.1.xdelta** de [Releases](https://github.com/johanderohan/mario-golf-64-traduccion-es/releases/tag/v1.1).
 2. Usa la ROM **USA, revisión 0, en formato .z64 (big-endian)**. Comprueba antes:
 
    | Original | Valor |
@@ -43,15 +45,25 @@ Se conservan voces y logotipo, nombres propios y tecnicismos habituales del golf
 3. Aplica con [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases) o con xdelta3:
 
    ```bash
-   xdelta3 -d -s "Mario Golf (USA).z64" Mario.Golf.N64.ES.v1.0.xdelta "Mario Golf (ES).z64"
+   xdelta3 -d -s "Mario Golf (USA).z64" Mario.Golf.N64.ES.v1.1.xdelta "Mario Golf (ES).z64"
    ```
 
-4. Comprueba el resultado: **33.554.432 bytes**, MD5 **`16d99993723f12082de3c5a8b33d670f`**.
+4. Comprueba el resultado: **33.554.432 bytes**, MD5 **`9455b4533d94fd0ee67634323b6110a1`**.
 5. Carga el resultado. Si el emulador pide el tipo de guardado, selecciona **SRAM de 32 KiB (256 Kbit)**. La cabecera incluye esa indicación para los emuladores que la reconocen.
 
 Cada versión se aplica sobre la **ROM USA original**, nunca sobre otra traducción ni sobre el parche anterior.
 
-SHA-256 del parche: `b56e24b09f57d971df6250a080cb964cec4d58db5601862e2529f77e88949c01`.
+SHA-256 del parche: `987e84131638b156a4718bbb1d4e479f9de534b4aff4bdb09c22790b4f2156c7`.
+
+## Cambios de v1.1
+
+Correcciones a raíz de los comentarios de Don Yevon:
+
+- La ficha de la bola ya no sale en inglés: CALLE, ANTEGREEN, GREEN, ROUGH ALTO, SEMI-ROUGH, BÚNKER, FUERA y OBSTÁC. DE AGUA; la distancia restante dice «FALTAN».
+- «Hole N» pasa a «Hoyo N» al presentar el hoyo.
+- Tipos de golpe: «Recto» con el degradado del original, y Draw y Fade recuperan su gráfico original (la «F» salía cortada).
+- «Bebé Mario» en el nombre de la clasificación y de las listas de rivales; «FALLA Y PIERDE» y «DRIVE MÁS LARGO»; cabeceras de la clasificación ajustadas para que no se recorten.
+- Sin cambiar todavía: nomenclatura de palos (M1/H2), rótulos grandes en inglés (NICE SHOT!…) y la unidad «ft.».
 
 ## Cambios de v1.0
 
