@@ -9,12 +9,12 @@ Se distribuye como **parche XDELTA**; necesitas tu propia copia del juego.
 
 ## Estado
 
-Versión **[v1.1 — Ficha de la bola, tipos de golpe y nombres corregidos](https://github.com/johanderohan/mario-golf-64-traduccion-es/releases/tag/v1.1)**, disponible **en revisión**.
+Versión **[v1.2 — Palos, rótulos y personajes opcionales](https://github.com/johanderohan/mario-golf-64-traduccion-es/releases/tag/v1.2)**, disponible **en revisión**.
 
 - Banco de **500 entradas** de mensajes, menús, reglas, nombres y torneos: 476 modificadas y 24 conservadas (nombres, tecnicismos, «No», símbolos o datos técnicos).
 - Créditos: 138 entradas revisadas, **31 cargos y rótulos traducidos**, con personas y empresas conservadas.
-- **75 cadenas o formatos ASCII** adaptados, incluidos Minigolf, estadísticas, guardar, puestos y marcadores.
-- **118 recursos gráficos** traducidos, contando sus variantes y fases: menús activos/inactivos, controles, opciones, monedas, resultados y HUD.
+- **92 cadenas o formatos ASCII** adaptados, incluidos Minigolf, estadísticas, guardar, puestos y marcadores.
+- **153 recursos gráficos** traducidos, contando sus variantes y fases: menús activos/inactivos, controles, opciones, monedas, resultados y HUD.
 - Tildes, eñes y signos de apertura añadidos a las fuentes del juego. Se mantienen las unidades y reglas originales.
 
 ### Comprobaciones y límites
@@ -31,7 +31,7 @@ Se conservan voces y logotipo, nombres propios y tecnicismos habituales del golf
 
 ## Cómo aplicar el parche
 
-1. Descarga **Mario.Golf.N64.ES.v1.1.xdelta** de [Releases](https://github.com/johanderohan/mario-golf-64-traduccion-es/releases/tag/v1.1).
+1. Descarga **Mario.Golf.N64.ES.v1.2.xdelta** de [Releases](https://github.com/johanderohan/mario-golf-64-traduccion-es/releases/tag/v1.2).
 2. Usa la ROM **USA, revisión 0, en formato .z64 (big-endian)**. Comprueba antes:
 
    | Original | Valor |
@@ -45,15 +45,32 @@ Se conservan voces y logotipo, nombres propios y tecnicismos habituales del golf
 3. Aplica con [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases) o con xdelta3:
 
    ```bash
-   xdelta3 -d -s "Mario Golf (USA).z64" Mario.Golf.N64.ES.v1.1.xdelta "Mario Golf (ES).z64"
+   xdelta3 -d -s "Mario Golf (USA).z64" Mario.Golf.N64.ES.v1.2.xdelta "Mario Golf (ES).z64"
    ```
 
-4. Comprueba el resultado: **33.554.432 bytes**, MD5 **`9455b4533d94fd0ee67634323b6110a1`**.
+4. Comprueba el resultado: **33.554.432 bytes**, MD5 **`e0d29fb2463fe54e37ada6e7020b13c7`**.
 5. Carga el resultado. Si el emulador pide el tipo de guardado, selecciona **SRAM de 32 KiB (256 Kbit)**. La cabecera incluye esa indicación para los emuladores que la reconocen.
 
 Cada versión se aplica sobre la **ROM USA original**, nunca sobre otra traducción ni sobre el parche anterior.
 
-SHA-256 del parche: `987e84131638b156a4718bbb1d4e479f9de534b4aff4bdb09c22790b4f2156c7`.
+SHA-256 del parche: `e1cd2f27bc4c7dba5ec88dac6bc8febe1fcbc2e2de1c94ea510e4d8440286b08`.
+
+## Cambios de v1.2
+
+- Maderas M1, M3 y M4 y hierros H2 a H9 en el indicador de palo y en los carretes.
+- Trece rótulos grandes traducidos. Se mantienen los pies («ft»).
+- Desbloqueo opcional de Joe, Sherry, Azalea y Kid sin Transfer Pak.
+
+Aplica el XDELTA a la ROM USA original, revisión 0 en formato .z64. El resultado normal tiene MD5 `e0d29fb2463fe54e37ada6e7020b13c7`.
+
+### Personajes de Game Boy Color
+
+El XDELTA conserva el desbloqueo original. Para activar los cuatro personajes, descarga también Mario.Golf.GBC.html y el [IPS de gallaux](https://github.com/gallaux/NintendoRomHacks/blob/c52b92bdbe4a2f521267865dcc44dde128336bf0/N64/Mario%20Golf%20%28USA%29%20-%20GBC%20characters%20unlocked.ips) con «Download raw file». Abre el HTML en tu navegador y selecciona la ROM ya traducida (1.1 o 1.2) y el IPS. Guarda la nueva copia por separado y haz una copia de seguridad de tu partida. No apliques el IPS directamente porque sustituye la suma de comprobación de la traducción.
+
+La herramienta procesa los archivos localmente. El IPS pertenece a gallaux y no se incluye aquí. Probado con ParaLLEl N64, sin probar en consola ni con Transfer Pak real.
+
+- SHA-256 del XDELTA `e1cd2f27bc4c7dba5ec88dac6bc8febe1fcbc2e2de1c94ea510e4d8440286b08`
+- SHA-256 del HTML `1ff01451c37484bb39c7f9dbbe97e0f274ec14d260c46036dc8bb73dde9d0227`
 
 ## Cambios de v1.1
 
